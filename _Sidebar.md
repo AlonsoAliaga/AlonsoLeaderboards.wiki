@@ -9,4 +9,4 @@
 ## Plugin stats
 + [bStats](https://bstats.org/plugin/bukkit/AlonsoLeaderboards/8940)
 ## Developer zone
-+ [Add leaderboards to your plugin](https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki/Add-leaderboards-to-your-plugin)
++ [Adding your leaderboards](https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki/Adding-your-leaderboards)
