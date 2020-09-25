@@ -1,0 +1,12 @@
++ [Home](https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki)
++ [Resource](https://www.spigotmc.org/resources/X/)
+## Getting started
++ [Commands](https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki/Commands)
++ [Placeholders](https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki/Placeholders)
++ [How to place leaderboards](https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki/How-to-place-leaderboards)
+## Features
++ [Features list](https://www.spigotmc.org/resources/X/)
+## Plugin stats
++ [bStats](https://bstats.org/plugin/bukkit/AlonsoLeaderboards/8940)
+## Developer zone
++ [Add leaderboards to your plugin]https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki/Add-leaderboards-to-your-plugin)
