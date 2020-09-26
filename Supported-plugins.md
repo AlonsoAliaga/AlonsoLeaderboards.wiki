@@ -11,4 +11,4 @@ Our team reserves the right to reject any application.\
 * aleagues-points
 * aleagues-league
 ***
-⚠ Your plugin might be removed at any time without warning if team consider it innapropiate.
+⚠ Your plugin might be removed at any time without warning if team consider it inappropiate.
