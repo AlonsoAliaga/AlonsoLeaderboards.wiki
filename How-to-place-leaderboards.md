@@ -25,4 +25,6 @@ Leaderboard is now created!\
 ![Leaderboard](https://i.gyazo.com/752da4581e30729029d1d1afb5a8d187.png)\
 Choose if you want the armorstand to be small or normal size.\
 **Armor stand is created!**\
-![Leaderboard](https://i.imgur.com/kZkgOSt.gif)
+![Leaderboard](https://i.imgur.com/kZkgOSt.gif)\
+**You can now edit it to make it look cool!**\
+![Leaderboard](https://i.gyazo.com/7abd9727122b8a8625f3b598180cea6a.png)
