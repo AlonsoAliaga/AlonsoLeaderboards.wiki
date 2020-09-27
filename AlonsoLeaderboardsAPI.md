@@ -10,7 +10,7 @@ AlonsoLeaguesAPI can be used to make some checks and modify player data easily.
 + Returns if leaderboard with specified leaderboard identifier has an entry registered with that ranking.
 ### `Map.Entry<String,Object> getRanking(@Nonnull String leaderboardIdentifier, int ranking)`
 + Returns entry from leaderboard mapped by playername as key and score as value. Returns null if not found or invalid identifier.
-### `Map.Entry<Integer,Map.Entry<String,Object>> getRanking(@Nonnull String leaderboardIdentifier,@Nonnull String playername)`
+## `Map.Entry<Integer,Map.Entry<String,Object>> getRanking(@Nonnull String leaderboardIdentifier,@Nonnull String playername)`
 + Returns entry mapped by ranking and map entry as value (playername, score). Returns null if not found or invalid identifier.
 ## Available events
 ### `LeaderboardExpansionRegisterEvent`
