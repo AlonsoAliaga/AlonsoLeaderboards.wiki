@@ -7,7 +7,7 @@ Our team reserves the right to reject any application.\
 # Index
 * [A](#A)
 ## A
-### [AlonsoLeagues](https://www.spigotmc.org/resources/authors/281176/) (✔)
+### [AlonsoLeagues](https://www.spigotmc.org/resources/84268/) (✔)
 * aleagues-points
 * aleagues-league
 ***
