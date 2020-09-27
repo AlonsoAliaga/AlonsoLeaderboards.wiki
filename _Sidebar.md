@@ -1,5 +1,5 @@
 + [Home](https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki)
-+ [Resource](https://www.spigotmc.org/resources/X/)
++ [Resource](https://www.spigotmc.org/resources/84267/)
 ## Getting started
 + [Commands](https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki/Commands)
 + [Placeholders](https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki/Placeholders)
@@ -7,7 +7,7 @@
 ## Community
 + [Community](https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki/Community)
 ## Features
-+ [Features list](https://www.spigotmc.org/resources/X/)
++ [Features list](https://www.spigotmc.org/resources/84267/)
 ## Plugin stats
 + [bStats](https://bstats.org/plugin/bukkit/AlonsoLeaderboards/8940)
 ## Developer zone
