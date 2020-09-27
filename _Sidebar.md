@@ -6,6 +6,7 @@
 + [How to place leaderboards](https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki/How-to-place-leaderboards)
 ## Community
 + [Community](https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki/Community)
++ [Supported plugins](https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki/Supported-plugins)
 ## Features
 + [Features list](https://www.spigotmc.org/resources/84267/)
 ## Plugin stats
