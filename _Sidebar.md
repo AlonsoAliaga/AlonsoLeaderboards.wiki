@@ -12,3 +12,4 @@
 + [bStats](https://bstats.org/plugin/bukkit/AlonsoLeaderboards/8940)
 ## Developer zone
 + [Adding your leaderboards](https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki/Adding-your-leaderboards)
++ [AlonsoLeaderboardsAPI](https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki/AlonsoLeaderboardsAPI)
