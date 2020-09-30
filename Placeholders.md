@@ -1,0 +1,36 @@
+## Placeholders
+Available placeholders for PlaceholdersAPI.\
+AlonsoLeaderboards offer some alternatives to use with PlaceholdersAPI.\
+\
+IDENTIFIER must be replaced with leaderboard identifier. Example: `aleagues-points`\
+RANKING must be replaced with leaderboard ranking you want. Example: `1` the first position.\
+\
+⚠ Keep in mind that all strings returned are defined by other plugins. **Not AlonsoLeaderboards.**
+
+### %alonsoleaderboards_developer%
+Returns plugin developer.\
+**Example:** AlonsoAliaga
+### %alonsoleaderboards_version%
+Returns plugin version.\
+**Example:** 0.1-BETA
+### %alonsoleaderboards_ranking_IDENTIFIER_RANKING%
+Returns ranking format or data not found as defined in expansion.\
+**Example:** `1. AlonsoAliaga - 12000` or `Data not found :(`
+### %alonsoleaderboards_ranking_fixed_IDENTIFIER_RANKING%
+Returns ranking format as defined in expansion or null (the same placeholder string) if not found.\
+You should not use this in servers. It's orientated to developers only.\
+**Example:** `1. AlonsoAliaga - 12000` or `Data not found :(`
+### %alonsoleaderboards_ranking_name_IDENTIFIER_RANKING%
+Returns player name in the ranking or name not found as defined in expansion.\
+**Example:** `1. AlonsoAliaga - 12000` or `Data not found :(`
+### %alonsoleaderboards_ranking_name_fixed_IDENTIFIER_RANKING%
+Returns player name in the ranking or null (the same placeholder string) if not found.\
+You should not use this in servers. It's orientated to developers only.\
+**Example:** `1. AlonsoAliaga - 12000` or `Data not found :(`
+### %alonsoleaderboards_ranking_score_IDENTIFIER_RANKING%
+Returns score from player in the ranking or score not found as defined in expansion.\
+**Example:** `1. AlonsoAliaga - 12000` or `Data not found :(`
+### %alonsoleaderboards_ranking_score_fixed_IDENTIFIER_RANKING%
+Returns score from player in the ranking or null (the same placeholder string) if not found.\
+You should not use this in servers. It's orientated to developers only.\
+**Example:** `1. AlonsoAliaga - 12000` or `Data not found :(`
