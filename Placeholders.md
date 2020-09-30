@@ -18,19 +18,29 @@ Returns ranking format or data not found as defined in expansion.\
 **Example:** `1. AlonsoAliaga - 12000` or `Data not found :(`
 ### %alonsoleaderboards_ranking_fixed_IDENTIFIER_RANKING%
 Returns ranking format as defined in expansion or null (the same placeholder string) if not found.\
-You should not use this in servers. It's orientated to developers only.\
-**Example:** `1. AlonsoAliaga - 12000` or `Data not found :(`
+⚠ You should not use this in servers. It's orientated to developers only.\
+**Example:**\
+**Placeholder:** `%alonsoleaderboards_ranking_aleagues-points_1%`\
+**Output:** `1. AlonsoAliaga - 12000` or `%alonsoleaderboards_ranking_aleagues-points_1%`
 ### %alonsoleaderboards_ranking_name_IDENTIFIER_RANKING%
 Returns player name in the ranking or name not found as defined in expansion.\
-**Example:** `1. AlonsoAliaga - 12000` or `Data not found :(`
+**Example:**\
+**Placeholder:** `%alonsoleaderboards_ranking_name_aleagues-points_1%`\
+**Output:** `AlonsoAliaga` or `No name`
 ### %alonsoleaderboards_ranking_name_fixed_IDENTIFIER_RANKING%
 Returns player name in the ranking or null (the same placeholder string) if not found.\
-You should not use this in servers. It's orientated to developers only.\
-**Example:** `1. AlonsoAliaga - 12000` or `Data not found :(`
+⚠ You should not use this in servers. It's orientated to developers only.\
+**Example:**\
+**Placeholder:** `%alonsoleaderboards_ranking_name_fixed_aleagues-points_1%`\
+**Output:** `AlonsoAliaga` or `%alonsoleaderboards_ranking_name_fixed_aleagues%`
 ### %alonsoleaderboards_ranking_score_IDENTIFIER_RANKING%
 Returns score from player in the ranking or score not found as defined in expansion.\
-**Example:** `1. AlonsoAliaga - 12000` or `Data not found :(`
+**Example:**\
+**Placeholder:** `%alonsoleaderboards_ranking_score_aleagues-points_1%`\
+**Output:** `12000` or `No score`
 ### %alonsoleaderboards_ranking_score_fixed_IDENTIFIER_RANKING%
 Returns score from player in the ranking or null (the same placeholder string) if not found.\
-You should not use this in servers. It's orientated to developers only.\
-**Example:** `1. AlonsoAliaga - 12000` or `Data not found :(`
+⚠ You should not use this in servers. It's orientated to developers only.\
+**Example:**\
+**Placeholder:** `%alonsoleaderboards_ranking_score_fixed_aleagues-points_1%`\
+**Output:** `12000` or `%alonsoleaderboards_ranking_score_fixed_aleagues-points_1%`
