@@ -10,5 +10,10 @@ Our team reserves the right to reject any application.\
 ### [AlonsoLeagues](https://www.spigotmc.org/resources/84268/) (✔)
 * aleagues-points
 * aleagues-league
+### [AlonsoPvP](https://www.spigotmc.org/resources/84049/) (✔) v0.5-BETA
+* apvp-kills
+* apvp-deaths
+* apvp-killstreak
+* apvp-bkillstreak
 ***
 ⚠ Your plugin might be removed at any time without warning if team consider it inappropiate.
