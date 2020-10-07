@@ -44,3 +44,25 @@ Returns score from player in the ranking or null (the same placeholder string) i
 **Example:**\
 **Placeholder:** `%alonsoleaderboards_ranking_score_fixed_aleagues-points_1%`\
 **Output:** `12000` or `%alonsoleaderboards_ranking_score_fixed_aleagues-points_1%`
+### %alonsoleaderboards_ranking_position_IDENTIFIER%
+Returns ranking for player in leaderboard or 0 if not found.\
+**Example:**\
+**Placeholder:** `%alonsoleaderboards_ranking_position_aleagues-points%`\
+**Output:** `1` or `0`
+### %alonsoleaderboards_ranking_position_fixed_IDENTIFIER%
+Returns ranking for player in leaderboard or null (the same placeholder string) if not found.\
+⚠ You should not use this in servers. It's orientated to developers only.\
+**Example:**\
+**Placeholder:** `%alonsoleaderboards_ranking_position_fixed_aleagues-points%`\
+**Output:** `1` or `%alonsoleaderboards_ranking_position_fixed_aleagues-points%`
+### %alonsoleaderboards_ranking_position_IDENTIFIER_TARGET%
+Returns ranking for specified player in leaderboard or 0 if not found.\
+**Example:**\
+**Placeholder:** `%alonsoleaderboards_ranking_position_aleagues-points_AlonsoAliaga%`\
+**Output:** `1` or `0`
+### %alonsoleaderboards_ranking_position_fixed_IDENTIFIER_TARGET%
+Returns ranking for specified player in leaderboard or null (the same placeholder string) if not found.\
+⚠ You should not use this in servers. It's orientated to developers only.\
+**Example:**\
+**Placeholder:** `%alonsoleaderboards_ranking_position_fixed_aleagues-points_AlonsoAliaga%`\
+**Output:** `1` or `%alonsoleaderboards_ranking_position_fixed_aleagues-points_AlonsoAliaga%`
