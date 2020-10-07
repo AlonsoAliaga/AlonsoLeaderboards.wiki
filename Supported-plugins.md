@@ -10,6 +10,9 @@ Our team reserves the right to reject any application.\
 ### [AlonsoLeagues](https://www.spigotmc.org/resources/84268/) (✔)
 * aleagues-points
 * aleagues-league
+### [AlonsoLevels](https://www.spigotmc.org/resources/83380/) (✔) v1.3-BETA
+* alevels-level
+* alevels-exp
 ### [AlonsoPvP](https://www.spigotmc.org/resources/84049/) (✔) v0.5-BETA
 * apvp-kills
 * apvp-deaths
