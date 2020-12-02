@@ -4,6 +4,7 @@
 + [Commands](https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki/Commands)
 + [Placeholders](https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki/Placeholders)
 + [How to place leaderboards](https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki/How-to-place-leaderboards)
++ [How to create leaderboards](https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki/How-to-create-leaderboards)
 ## Community
 + [Community](https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki/Community)
 + [Supported plugins](https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki/Supported-plugins)
