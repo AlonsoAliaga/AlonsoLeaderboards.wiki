@@ -31,6 +31,6 @@ Choose if you want the armorstand to be small or normal size.\
 ## Adding NPC (ADDED IN 🔰 1.0-BETA)
 ### 1) Make sure you have the required permission to place leaderboard signs.
 ### 2) Look directly to the leaderboard sign and run next command:
-https://i.gyazo.com/ce7561e18028daf34345d5cd8547af45.png
+![Leaderboard](https://i.gyazo.com/ce7561e18028daf34345d5cd8547af45.png)
 **NPC is now created and linked!**
 ![Leaderboard](https://i.gyazo.com/fae5623da70008a4885376688b6587d5.png)\
