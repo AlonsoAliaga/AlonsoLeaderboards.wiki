@@ -16,7 +16,7 @@ Order can be true (decreasing) or false (ascending) **Default:** true\
 Decimal can be true (double) or false (integer) **Default:** false
 ### /alonsoleaderboards createlinked <identifier> <placeholder> <display-placeholder> <interval> <order?> <decimal?>
 Create linked placeholder leaderboard with custo identifier, tracking specific placeholder but displaying other.\
-Interval can be a positive number greater or equal than 1 (time in minutes between leaderboard/data update) **Recommended:** 5\
+Interval can be a positive between 1 and 20 (inclusive). It's the time in minutes between leaderboard/data update. **Recommended:** 5\
 Order can be true (decreasing) or false (ascending) **Default:** true\
 Decimal can be true (double) or false (integer) **Default:** false
 ### /alonsoleaderboards setupholo <lb-identifier> <holo-identifier> <tops> <line1|line2|etc>
