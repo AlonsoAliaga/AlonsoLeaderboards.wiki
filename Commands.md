@@ -1,0 +1,34 @@
+# AlonsoLeaderboards command
+Main command is `/alonsoleaderboards`
+You can change aliases to fit your needs in "Options.Aliases"
+
+**`⚠️ You MUST restart to apply changes. Plugman or similar plugins are not and will never be supported.`**
+
+# AlonsoLeaderboards subcommands
+Here is the list of available subcommands you can use.
+
+**`⚠️ Make sure you are using latest version.`**
+
+### /alonsoleaderboards create <identifier> <placeholder> <interval> <order?> <decimal?>
+Create placeholder leaderboard with custo identifier, tracking specific placeholder.\
+Interval can be a positive number greater or equal than 1 (time in minutes between leaderboard/data update) **Recommended:** 5\
+Order can be true (decreasing) or false (ascending) **Default:** true\
+Decimal can be true (double) or false (integer) **Default:** false
+### /alonsoleaderboards createlinked <identifier> <placeholder> <display-placeholder> <interval> <order?> <decimal?>
+Create linked placeholder leaderboard with custo identifier, tracking specific placeholder but displaying other.\
+Interval can be a positive number greater or equal than 1 (time in minutes between leaderboard/data update) **Recommended:** 5\
+Order can be true (decreasing) or false (ascending) **Default:** true\
+Decimal can be true (double) or false (integer) **Default:** false
+### /alonsoleaderboards setupholo <lb-identifier> <holo-identifier> <tops> <line1|line2|etc>
+Setup holo for specific leaderboard.\
+**lb-identifier** must be a valid leaderbaord identifier. (Autocomplete is available)\
+**holo-identifier** will be the name for the holographic display hologram. (Must be unique)\
+**tops** must be a positive number greater or equal than 1 but lower or equal than 20. Amount of tops positions (Recommended 10)
+### /alonsoleaderboards armorstand <small/normal>
+Create armorstand for specific leaderboard sign you are looking at.
+### /alonsoleaderboards npc
+Create a NPC for specific leaderboard sign you are looking at.
+### /alonsoleaderboards reload
+Reload basic configuration **(Restart recommended)**
+
+**`⚠️ REMINDER: Plugman or similar plugins are not and will never be supported.`**
