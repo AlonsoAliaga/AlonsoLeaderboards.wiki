@@ -66,3 +66,13 @@ Returns ranking for specified player in leaderboard or null (the same placeholde
 **Example:**\
 **Placeholder:** `%alonsoleaderboards_ranking_position_fixed_aleagues-points_AlonsoAliaga%`\
 **Output:** `1` or `%alonsoleaderboards_ranking_position_fixed_aleagues-points_AlonsoAliaga%`
+### %alonsoleaderboards_watch_time_to_update_IDENTIFIER_TARGET% **(🔰 ADDED IN 1.3-BETA)**
+Returns time before next update in watch format.\
+**Example:**\
+**Placeholder:** `%alonsoleaderboards_watch_time_to_update_aleagues-points%`\
+**Output:** `00:50`
+### %alonsoleaderboards_format_time_to_update_IDENTIFIER_TARGET% **(🔰 ADDED IN 1.3-BETA)**
+Returns time before next update in human readable format.\
+**Example:**\
+**Placeholder:** `%alonsoleaderboards_format_time_to_update_aleagues-points%`\
+**Output:** `0m 50s`
