@@ -27,6 +27,12 @@ Setup holo for specific leaderboard.\
 **lb-identifier** must be a valid leaderbaord identifier. (Autocomplete is available)\
 **holo-identifier** will be the name for the holographic display hologram. (Must be unique)\
 **tops** must be a positive between 1 and 20 (inclusive). Amount of tops positions. **Recommended:** 10
+### /alonsoleaderboards setupholotime <lb-identifier> <holo-identifier> <tops> <line1|line2|etc>
+**Permission:** alonsoleaderboards.admin (Configurable)\
+Setup holo for specific leaderboard with time left placeholder at the end.\
+**lb-identifier** must be a valid leaderbaord identifier. (Autocomplete is available)\
+**holo-identifier** will be the name for the holographic display hologram. (Must be unique)\
+**tops** must be a positive between 1 and 20 (inclusive). Amount of tops positions. **Recommended:** 10
 ### /alonsoleaderboards armorstand <small/normal>
 **Permission:** alonsoleaderboards.admin (Configurable)\
 Create armorstand for specific leaderboard sign you are looking at.
