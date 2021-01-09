@@ -1,5 +1,5 @@
 # How to create linked leaderboards (ADDED IN 🔰 1.0-BETA)
-To create leaderboards based on placeholders from PlaceholderAPI follow make sure the following:\
+To create leaderboards based on placeholders from PlaceholderAPI follow make sure the following:
 1) PlaceholderAPI is installing and working correctly.
 2) The placeholder you want to use returns a integer or double (decimals)
 3) The display placeholder you want to use is working (doesn't return same placeholder)
@@ -17,7 +17,7 @@ For this example we will use the following information:\
 \
 ⚠️ **Let's start!**
 
-1) Type the command `/alonsoleaderboards create` and DON'T RUN IT!
+1) Type the command `/alonsoleaderboards createlinked` and DON'T RUN IT!
 2) Type the identifier you want. In this case "top-leagues" and add space.
 3) Type the placeholder to be tracked. In this case %alonsoleagues_points% and add space.
 4) Type the placeholder to be displayed. In this case %alonsoleagues_league_display% and add space.
@@ -25,7 +25,7 @@ For this example we will use the following information:\
 6) Type order value, since we want it to be highest to lowest it will be true.
 7) Since this is a points leaderboard, we disable decimal support.
 8) Final command will look like this:\
-`/alonsoleaderboards create top-leagues %alonsoleagues_points% %alonsoleagues_league_display% 1 true false`
+`/alonsoleaderboards createlinked top-leagues %alonsoleagues_points% %alonsoleagues_league_display% 1 true false`
 8) Run the command.\
 \
 🎉 **CONGRATULATIONS! LINKED LEADERBOARD IS NOW CREATED!**\
