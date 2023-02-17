@@ -18,5 +18,12 @@ Our team reserves the right to reject any application.\
 * apvp-deaths
 * apvp-killstreak
 * apvp-bkillstreak
+### [AlonsoRFTB](https://alonsoaliaga.com/AlonsoRFTB/) (✔)
+* arftb-bkills
+* arftb-rkills
+* arftb-bwins
+* arftb-rwins
+* arftb-pgames
+* arftb-ggs
 ***
 ⚠ Your plugin might be removed at any time without warning if team consider it inappropiate.
