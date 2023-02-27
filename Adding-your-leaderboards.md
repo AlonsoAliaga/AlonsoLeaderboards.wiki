@@ -3,6 +3,8 @@
 ⚠ **This is only for developers.**\
 ⚠ **This is only for developers.**\
 ⚠ **This is only for developers.**\
+⚠ **This is only for developers.**\
+⚠ **This is only for developers.**\
 \
 To add leaderboard from your plugin import our jar to your project.\
 \
